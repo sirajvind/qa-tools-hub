@@ -31,6 +31,7 @@ Automated testing enhances efficiency and accuracy in the QA process. This secti
 - **Cypress**: A JavaScript-based end-to-end testing framework built for modern web applications.
 - **Robot Framework**: A generic open-source automation framework for acceptance testing and robotic process automation (RPA).
 - **Appium**: An open-source tool for automating native, mobile web, and hybrid applications on iOS and Android platforms.
+- **[Agent QA](https://github.com/vostride/agent-qa)**: A source-available tool for authoring and running natural-language regression tests against web, Android, and iOS applications, with deterministic checks and reviewable run evidence.
 - **TestComplete**: A functional UI testing tool for desktop, mobile, and web applications, supporting various scripting languages.
 
 ## Cloud-Based Testing Tools
